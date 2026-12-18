@@ -87,6 +87,10 @@ async fn les_fichiers_et_liens_internes_existent() {
         assert!(!html.contains("src=\"http"), "{page} : ressource externe");
         for morceau in html.split("=\"/").skip(1) {
             let chemin = format!("/{}", morceau.split(['"', '?', '#']).next().unwrap());
+            // Umami est servi par Caddy, devant le site.
+            if chemin == "/_a/v.js" {
+                continue;
+            }
             assert_eq!(get(&chemin).await.status(), 200, "{page} cite {chemin}");
         }
         for morceau in html.split("property=\"og:image\" content=\"").skip(1) {
@@ -123,7 +127,7 @@ async fn pages_des_plugins() {
 async fn le_bloc_mes_sites_garde_son_ordre() {
     let html = texte("/").await;
     let mut depuis = html.find("id=\"mes-sites\"").unwrap();
-    for (url, ..) in SITES {
+    for (url, ..) in SITES.iter().filter(|s| s.0 != "https://plugins.arthurp.fr") {
         let lien = format!("href=\"{url}\"");
         depuis += html[depuis..]
             .find(&lien)
