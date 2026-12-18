@@ -152,7 +152,7 @@ pub static PLUGINS: [Plugin; 4] = [
         id: "arthur-pbty.navidrome",
         nom: "Navidrome Player",
         depot: "https://github.com/arthur-pbty/omarchy-navidrome",
-        marketplace: false,
+        marketplace: true,
         categorie: ("Musique", "Music"),
         titre: (
             "Navidrome Player pour Omarchy : ta musique dans la barre",

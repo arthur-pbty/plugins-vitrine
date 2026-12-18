@@ -155,7 +155,7 @@ fn installer(l: Langue) -> Markup {
             ul.commandes {
                 @for p in &PLUGINS { li { h3 { a href=(p.chemin(l)) { (p.nom) } } (commande(l, &p.installation())) } }
             }
-            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où trois d'entre eux sont validés ; Navidrome Player est en cours de relecture.", ", where three of them are approved; Navidrome Player is under review.")) }
+            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où les quatre sont validés.", ", where all four are approved.")) }
             dl.faits.communs { @for (t, d) in communs { div { dt { (t) } dd { (d) } } } }
         },
     )
