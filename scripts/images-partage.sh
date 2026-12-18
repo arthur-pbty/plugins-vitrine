@@ -34,6 +34,9 @@ image wireguard-homelab en "Wire&shy;Guard <b>Homelab</b>" "the way back home." 
 image navidrome fr "Navi&shy;drome <b>Player</b>" "ta musique, ton serveur." navidrome &
 image navidrome en "Navi&shy;drome <b>Player</b>" "your music, your server." navidrome &
 wait
+image uptime-kuma fr "Uptime <b>Kuma</b>" "le pouls de tes services." uptime-kuma &
+image uptime-kuma en "Uptime <b>Kuma</b>" "your services’ pulse." uptime-kuma &
+wait
 image touchscreen-toggle fr "Touch&shy;screen <b>Toggle</b>" "bas les pattes." touchscreen-toggle &
 image touchscreen-toggle en "Touch&shy;screen <b>Toggle</b>" "hands off." touchscreen-toggle &
 wait

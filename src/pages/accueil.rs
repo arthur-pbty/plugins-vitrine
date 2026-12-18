@@ -8,8 +8,8 @@ use maud::{html, Markup, PreEscaped};
 
 const FEUILLES: usize = 4;
 
-const DESCRIPTION_FR: &str = "Les plugins Omarchy d'Arthur Puechberty : NAS UGREEN, VPN WireGuard, lecteur Navidrome et écran tactile, directement dans la barre. Libres et gratuits.";
-const DESCRIPTION_EN: &str = "Omarchy plugins by Arthur Puechberty: UGREEN NAS, WireGuard VPN, Navidrome player and touchscreen, right in the bar. Free and open source.";
+const DESCRIPTION_FR: &str = "Les plugins Omarchy d'Arthur Puechberty : NAS UGREEN, VPN WireGuard, lecteur Navidrome, Uptime Kuma et écran tactile, dans la barre. Libres et gratuits.";
+const DESCRIPTION_EN: &str = "Omarchy plugins by Arthur Puechberty: UGREEN NAS, WireGuard VPN, Navidrome player, Uptime Kuma and touchscreen, right in the bar. Free, open source.";
 
 pub fn page(l: Langue) -> String {
     let (chemin, autre) = (l.t("/", "/en/"), l.t("/en/", "/"));
@@ -42,7 +42,7 @@ pub fn page(l: Langue) -> String {
 }
 
 fn couverture(l: Langue) -> Markup {
-    let [nas, wg, musique, _] = &PLUGINS;
+    let [nas, wg, musique, ..] = &PLUGINS;
     html! {
         section.sheet.cover #couverture aria-labelledby="couverture-titre" {
             div.cover-left {
@@ -59,8 +59,8 @@ fn couverture(l: Langue) -> Markup {
                     span.star aria-hidden="true" { "✳" }
                     div {
                         p { (PreEscaped(l.t(
-                            "Mon NAS, mon VPN, ma musique : <b>ce que j'utilise tous les jours, à un clic</b>. J'ai écrit ces plugins pour mon propre bureau Omarchy, puis je les ai nettoyés pour que n'importe qui puisse s'en servir.",
-                            "My NAS, my VPN, my music: <b>the things I use every day, one click away</b>. I wrote these plugins for my own Omarchy desktop, then cleaned them up so anyone can use them.",
+                            "Mon NAS, mon VPN, ma musique, mes services : <b>ce que j'utilise tous les jours, à un clic</b>. J'ai écrit ces plugins pour mon propre bureau Omarchy, puis je les ai nettoyés pour que n'importe qui puisse s'en servir.",
+                            "My NAS, my VPN, my music, my services: <b>the things I use every day, one click away</b>. I wrote these plugins for my own Omarchy desktop, then cleaned them up so anyone can use them.",
                         ))) }
                         div.actions {
                             a.bouton href="#plugins" { (l.t("Voir les plugins ↓", "See the plugins ↓")) }
@@ -155,7 +155,7 @@ fn installer(l: Langue) -> Markup {
             ul.commandes {
                 @for p in &PLUGINS { li { h3 { a href=(p.chemin(l)) { (p.nom) } } (commande(l, &p.installation())) } }
             }
-            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où les quatre sont validés.", ", where all four are approved.")) }
+            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où quatre sont validés. Uptime Kuma Control est en cours d'examen.", ", where four are approved. Uptime Kuma Control is under review.")) }
             dl.faits.communs { @for (t, d) in communs { div { dt { (t) } dd { (d) } } } }
         },
     )

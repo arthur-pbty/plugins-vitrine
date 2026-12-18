@@ -13,6 +13,7 @@ Live at **https://plugins.arthurp.fr** (French) and **https://plugins.arthurp.fr
 | [UGREEN NAS](https://plugins.arthurp.fr/en/ugreen-nas) | Volumes, RAID, disks, Docker and power, over SSH | [omarchy-ugreen-nas](https://github.com/arthur-pbty/omarchy-ugreen-nas) |
 | [WireGuard Homelab](https://plugins.arthurp.fr/en/wireguard-homelab) | A home VPN that connects and recovers on its own | [omarchy-wireguard-homelab](https://github.com/arthur-pbty/omarchy-wireguard-homelab) |
 | [Navidrome Player](https://plugins.arthurp.fr/en/navidrome) | Navidrome / Subsonic player | [omarchy-navidrome](https://github.com/arthur-pbty/omarchy-navidrome) |
+| [Uptime Kuma Control](https://plugins.arthurp.fr/en/uptime-kuma) | Live status, grouped alerts, pause and maintenance | [omarchy-uptime-kuma](https://github.com/arthur-pbty/omarchy-uptime-kuma) |
 | [Touchscreen Toggle](https://plugins.arthurp.fr/en/touchscreen-toggle) | Turn the touchscreen on and off | [omarchy-touchscreen-toggle](https://github.com/arthur-pbty/omarchy-touchscreen-toggle) |
 
 ## What's inside
@@ -53,4 +54,4 @@ docker compose up -d      # container on port 8091
 
 ## Credits
 
-A personal project, not affiliated with Omarchy, UGREEN, WireGuard or Navidrome.
+A personal project, not affiliated with Omarchy, UGREEN, WireGuard, Navidrome or Uptime Kuma.

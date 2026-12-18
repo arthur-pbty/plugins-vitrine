@@ -53,7 +53,7 @@ impl Plugin {
     }
 }
 
-pub static PLUGINS: [Plugin; 4] = [
+pub static PLUGINS: [Plugin; 5] = [
     Plugin {
         slug: "ugreen-nas",
         id: "arthur-pbty.ugreen-nas",
@@ -194,6 +194,54 @@ pub static PLUGINS: [Plugin; 4] = [
         alt: ("Le lecteur Navidrome : titre en cours, commandes, recherche et derniers albums", "The Navidrome player: current song, controls, search and latest albums"),
         taille: (390, 536),
         modifie: "2026-12-18",
+    },
+    Plugin {
+        slug: "uptime-kuma",
+        id: "arthur-pbty.uptime-kuma",
+        nom: "Uptime Kuma Control",
+        depot: "https://github.com/arthur-pbty/omarchy-uptime-kuma",
+        marketplace: false,
+        categorie: ("Surveillance", "Monitoring"),
+        titre: (
+            "Uptime Kuma pour Omarchy : tes services dans la barre",
+            "Uptime Kuma for Omarchy: your services in the bar",
+        ),
+        description: (
+            "Plugin Uptime Kuma pour la barre d'Omarchy : état en direct, alertes regroupées, pannes connues ignorées, pause, maintenance et temps de réponse.",
+            "Uptime Kuma plugin for the Omarchy bar: live status, grouped alerts, known outages ignored, pause, maintenance and response times.",
+        ),
+        phrase: (
+            "L'état de tous tes services en direct, et une alerte seulement quand il le faut.",
+            "The live state of all your services, and an alert only when it matters.",
+        ),
+        accroche: ("le pouls de tes services.", "your services' pulse."),
+        pourquoi: &[
+            (
+                "Un petit cœur dans la barre, avec le nombre de services qui répondent. Il ne passe au rouge que si quelque chose demande ton attention.",
+                "A small heart in the bar, with how many services answer. It only turns red when something needs your attention.",
+            ),
+            (
+                "Un service éteint exprès ne doit pas laisser la barre en alerte pendant des jours. Un clic l'ignore, et il revient tout seul dans le décompte dès qu'il répond à nouveau.",
+                "A service that is off on purpose should not keep the bar alarmed for days. One click ignores it, and it counts again by itself as soon as it answers.",
+            ),
+        ],
+        points: &[
+            (("Alertes regroupées", "Grouped alerts"), ("Si dix services tombent ensemble, une seule notification. Puis une autre au retour, avec la durée de la panne.", "If ten services go down together, you get a single notification. Then another when they are back, with how long it lasted.")),
+            (("Fiche détaillée", "Details"), ("Temps de réponse sur 24 heures ou 30 jours, disponibilité, certificat et dernières pannes avec leur erreur.", "Response time over 24 hours or 30 days, uptime, certificate and past outages with their error.")),
+            (("Actions", "Actions"), ("Ouvrir le service, le mettre en pause ou en maintenance pour une heure, avec un second clic pour confirmer.", "Open the service, pause it or put it in maintenance for an hour, with a second click to confirm.")),
+            (("Rangé comme chez toi", "Sorted your way"), ("Par groupes ou étiquettes d'Uptime Kuma, sinon par type, avec une recherche au clavier.", "By your Uptime Kuma groups or tags, else by kind, with keyboard search.")),
+        ],
+        bon_a_savoir: &[
+            ("Prévu pour Uptime Kuma 2. La double authentification est acceptée.", "Made for Uptime Kuma 2. Two-factor authentication works."),
+            ("Le mot de passe n'est jamais enregistré : seul le jeton de session reste dans le trousseau du bureau.", "The password is never stored: only the session token stays in your desktop keyring."),
+            ("Ignorer une panne ne vaut que sur cet ordinateur. Pour faire taire aussi Uptime Kuma, utilise la maintenance.", "Ignoring an outage only applies to this computer. To silence Uptime Kuma too, use a maintenance."),
+            ("Projet personnel, sans lien avec Uptime Kuma.", "A personal project, not affiliated with Uptime Kuma."),
+        ],
+        ensuite: "",
+        apres: ("Clique sur le cœur dans la barre et connecte-toi avec l'adresse de ton Uptime Kuma.", "Click the heart in the bar and sign in with your Uptime Kuma address."),
+        alt: ("Le plugin Uptime Kuma, en anglais : pannes, sondes par groupe, puis la fiche d'un service avec ses temps de réponse", "The Uptime Kuma plugin: outages, monitors by group, then the details of a service with its response times"),
+        taille: (525, 912),
+        modifie: "2026-12-19",
     },
     Plugin {
         slug: "touchscreen-toggle",

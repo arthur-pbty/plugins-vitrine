@@ -53,7 +53,7 @@ pub fn mentions_legales(l: Langue) -> String {
                 p { "Ce site est hébergé sur une infrastructure informatique personnelle (auto-hébergement), administrée par l'éditeur du site en France." }
                 p { "Le nom de domaine " strong { "arthurp.fr" } " est enregistré auprès d'" strong { "OVHcloud" } " en qualité de bureau d'enregistrement. OVHcloud n'héberge pas les pages de ce site." }
                 h2 { "Crédits" }
-                p { "Omarchy est un projet de ses auteurs respectifs. UGREEN, WireGuard et Navidrome sont des noms ou marques de leurs propriétaires. Ce site et ces plugins sont des projets personnels, sans lien avec eux." }
+                p { "Omarchy est un projet de ses auteurs respectifs. UGREEN, WireGuard, Navidrome et Uptime Kuma sont des noms ou marques de leurs propriétaires. Ce site et ces plugins sont des projets personnels, sans lien avec eux." }
                 h2 { "Propriété intellectuelle" }
                 p { "Le code des plugins est publié sous licence MIT. Les textes et images propres à ce site sont réservés, sauf mention contraire." }
                 h2 { "Liens externes" }
@@ -75,7 +75,7 @@ pub fn mentions_legales(l: Langue) -> String {
                 p { "This site is hosted on personal infrastructure (self-hosted), run by the publisher in France." }
                 p { "The domain name " strong { "arthurp.fr" } " is registered with " strong { "OVHcloud" } " as registrar. OVHcloud does not host the pages of this site." }
                 h2 { "Credits" }
-                p { "Omarchy belongs to its respective authors. UGREEN, WireGuard and Navidrome are names or trademarks of their owners. This site and these plugins are personal projects, not affiliated with them." }
+                p { "Omarchy belongs to its respective authors. UGREEN, WireGuard, Navidrome and Uptime Kuma are names or trademarks of their owners. This site and these plugins are personal projects, not affiliated with them." }
                 h2 { "Intellectual property" }
                 p { "The plugins' code is released under the MIT licence. The texts and images of this site are reserved, unless stated otherwise." }
                 h2 { "External links" }
