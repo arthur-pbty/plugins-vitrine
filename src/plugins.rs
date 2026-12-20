@@ -200,7 +200,7 @@ pub static PLUGINS: [Plugin; 5] = [
         id: "arthur-pbty.uptime-kuma",
         nom: "Uptime Kuma Control",
         depot: "https://github.com/arthur-pbty/omarchy-uptime-kuma",
-        marketplace: false,
+        marketplace: true,
         categorie: ("Surveillance", "Monitoring"),
         titre: (
             "Uptime Kuma pour Omarchy : tes services dans la barre",

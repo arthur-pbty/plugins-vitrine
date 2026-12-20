@@ -155,7 +155,7 @@ fn installer(l: Langue) -> Markup {
             ul.commandes {
                 @for p in &PLUGINS { li { h3 { a href=(p.chemin(l)) { (p.nom) } } (commande(l, &p.installation())) } }
             }
-            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où quatre sont validés. Uptime Kuma Control est en cours d'examen.", ", where four are approved. Uptime Kuma Control is under review.")) }
+            p.note { (l.t("Ou depuis le ", "Or from the ")) a href="https://plugins.omarchy.org" { (l.t("marketplace d'Omarchy", "Omarchy marketplace")) } (l.t(", où les cinq sont validés.", ", where all five are approved.")) }
             dl.faits.communs { @for (t, d) in communs { div { dt { (t) } dd { (d) } } } }
         },
     )
