@@ -87,7 +87,7 @@ async fn les_fichiers_et_liens_internes_existent() {
         assert!(!html.contains("src=\"http"), "{page} : ressource externe");
         for morceau in html.split("=\"/").skip(1) {
             let chemin = format!("/{}", morceau.split(['"', '?', '#']).next().unwrap());
-            // Umami est servi par Caddy, devant le site.
+            // Le script d'Audience est servi par Caddy, devant le site.
             if chemin == "/_a/v.js" {
                 continue;
             }

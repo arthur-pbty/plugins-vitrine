@@ -54,7 +54,7 @@ pub fn gabarit(p: Page, contenu: Markup) -> String {
             head {
                 meta charset="utf-8";
                 meta name="viewport" content="width=device-width, initial-scale=1";
-                script defer src="/_a/v.js" data-website-id="629afdc7-0e87-4ae5-973d-d00590245a85" data-domains="plugins.arthurp.fr" {}
+                script async src="/_a/v.js" {}
                 title { (p.titre) }
                 meta name="description" content=(p.description);
                 @if p.indexable {
